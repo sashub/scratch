@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T05:00:00Z",
+  "_captured_run_id": "r_b14fe13d6675442f8197b10f1be3da1b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC DATASETS library=WORK",
+    "1    CUSTOMERS                        DATA",
+    "2    ORDERS                           DATA",
+    "NOTE: Macro variable VARLIST = \"cust_id\",\"cust_name\",\"region\",\"signup_dt\"",
+    "NOTE: PROC PRINT completed: 1 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
