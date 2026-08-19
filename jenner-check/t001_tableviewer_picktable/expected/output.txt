@@ -1,0 +1,12 @@
+                        STREAMTABLE: column list + row count that would be sent to Handsontable
+
+
+                                   varlist           LIBDS
+------------------------------------------  --------------
+"cust_id","cust_name","region","signup_dt"  WORK.CUSTOMERS
+
+                        STREAMTABLE: column list + row count that would be sent to Handsontable
+
+row_count
+---------
+        8

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tableviewer_picktable",
+  "source_file": "tableViewer/tableViewer.sas",
+  "source_blob_sha": "a8fe8565ec274d8178212da9e54238745842acc6",
+  "source_commit": "49cbc3e715759a077538e762310e5c822305befd",
+  "notes": "Adapted from the PICKTABLE and STREAMTABLE branches of the STP driver macro %x: proc datasets lib=... directory listing, then a row subset + dictionary.columns variable-list build, both copied verbatim in logic. %assign_lib's SAS Metadata Server lookup was replaced with a plain LIBNAME against 8-row inline sample customers/orders tables (no metadata server available here). The ods output \"Library Members\" = ... capture around proc datasets was dropped after confirming Jenner does not yet register an ODS output object for PROC DATASETS' default directory listing under any name (Members or the label Library Members) -- see set/ regression test filed alongside this run. The directory listing is shown via the procedure's own log/output instead, and the STREAMTABLE column-list logic (dictionary.columns, unchanged) is exercised as-is."
+}
